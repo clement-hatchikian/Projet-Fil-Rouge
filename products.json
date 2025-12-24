@@ -1,0 +1,197 @@
+[
+    {
+        "id": "1",
+        "title": "T-shirt",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Pull",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Pantalon",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Veste",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Chemise",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Short",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Sac",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Chaussures",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Au Fil des Promesses",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Au Fil des Promesses",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Au Fil des Promesses",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Au Fil des Promesses",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    },
+    {
+        "id": "1",
+        "title": "Au Fil des Promesses",
+        "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
+        "category": "Esthetique",
+        "price": "9.99",
+        "rating": "4",
+        "stock": "10",
+        "imageurl": "https://placehold.co/600x400?text=produit1",
+        "gallery": [
+            "https://placehold.co/600x400?text=produit1",
+            "https://placehold.co/600x400?text=produit1-2",
+            "https://placehold.co/600x400?text=produit1-3"
+        ]
+    }
+]
