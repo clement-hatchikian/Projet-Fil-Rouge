@@ -3,8 +3,7 @@
         "id": "1",
         "title": "T-shirt",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
-        "category": "Esthetique",
-        "price": "9.99",
+        "category": "Esthetique",        "price": "9.99",
         "rating": "4",
         "stock": "10",
         "imageurl": "https://placehold.co/600x400?text=produit1",
@@ -15,7 +14,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "2",
         "title": "Pull",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -30,7 +29,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "3",
         "title": "Pantalon",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -45,7 +44,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "4",
         "title": "Veste",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -60,7 +59,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "5",
         "title": "Chemise",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -75,7 +74,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "6",
         "title": "Short",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -90,7 +89,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "7",
         "title": "Sac",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -105,7 +104,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "8",
         "title": "Chaussures",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -120,7 +119,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "9",
         "title": "Au Fil des Promesses",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -135,7 +134,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "10",
         "title": "Au Fil des Promesses",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -150,7 +149,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "11",
         "title": "Au Fil des Promesses",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -165,7 +164,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "12",
         "title": "Au Fil des Promesses",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",
@@ -180,7 +179,7 @@
         ]
     },
     {
-        "id": "1",
+        "id": "13",
         "title": "Au Fil des Promesses",
         "description": "Au Fil des Promesses est un site de vente en ligne qui vous vends du rêve.",
         "category": "Esthetique",

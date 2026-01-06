@@ -3,24 +3,96 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="Myaccount.css" />
+    <link rel="stylesheet" href="css/main.css" />
     <link rel="icon" type="image/x-icon" href="/fil rouge.png" />
     <title>Mon compte</title>
   </head>
   <body>
+
     <header>
-      <h1>Au Fil des Promesses</h1>
+      <p class="baseline">Au Fil des Promesses</p>
       <div class="part1">
         <div class="topnav">
           <img id="Menu" src="img/hamburger.png" width="50px" alt="Menu" />
-          <a class="active" href="#home">Menu</a>
-          <a href="#contact">S'identifier</a>
-          <a href="#" class="notification">
-            <span>Boite personnelle</span>
-            <span class="badge">1</span>
-          </a>
+          <a href="/">Menu</a>
+          <a href="product.html">Homme</a>
+          <a href="#">Femme</a>
+          <a class="contact" href="#">S'identifier</a>
         </div>
       </div>
+      <div class="part2">
+        <input type="text" name="Recherche" placeholder="Rechercher..." />
+      </div>
     </header>
+
+    <main>
+      <h1>Historique des commandes :</h1>
+      <div class="slideshow-container">
+        <div class="slides mySlides1">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+        </div>
+
+        <div class="slides mySlides1">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+        </div>
+        <a class="prev" onclick="plusSlides(-1, 0)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 0)">&#10095;</a>
+      </div>
+    </main>
+
+    <button class="button1"><strong>Aide et contact</strong></button>
+
+    <footer>
+      Mentions légales | Conditions générales de vente | Politique de
+      confidentialité | Cookies © 2026 Au Fil des Promesses
+    </footer>
+
+    <script>
+      let slideIndex = [1, 1];
+      let slideId = ["mySlides1"];
+      showSlides(1, 0);
+      showSlides(1, 1);
+
+      function plusSlides(n, no) {
+        showSlides((slideIndex[no] += n), no);
+      }
+
+      function showSlides(n, no) {
+        let i;
+        let x = document.getElementsByClassName(slideId[no]);
+        if (n > x.length) {
+          slideIndex[no] = 1;
+        }
+        if (n < 1) {
+          slideIndex[no] = x.length;
+        }
+        for (i = 0; i < x.length; i++) {
+          x[i].style.display = "none";
+        }
+        x[slideIndex[no] - 1].style.display = "flex";
+      }
+    </script>
   </body>
 </html>

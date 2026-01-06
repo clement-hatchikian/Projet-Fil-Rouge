@@ -1,20 +1,3 @@
-* {
-  box-sizing: border-box;
-  border: dashed 1px white;
-  background-color: rgba(0, 0, 0, 0.1);
-}
-.mySlides1,
-.mySlides2 {
-  display: none;
-}
-img {
-  vertical-align: middle;
-}
-
-body {
-  margin: auto;
-  background-color: whitesmoke;
-}
 h1 {
   text-align: center;
 }
@@ -34,20 +17,18 @@ a {
 .topnav a {
   margin: auto;
   float: left;
-  color: #333;
+  color: #000000;
   text-align: center;
   padding: 14px 35px;
   text-decoration: none;
   font-size: 17px;
 }
-
-#Menu{
+#Menu {
   margin: auto;
   padding: 4px;
   float: left;
   border: none;
 }
-
 
 .topnav a:hover {
   background-color: lightgray;
@@ -73,16 +54,39 @@ input[type="text"]:focus {
 }
 /*///////////////////////////////////*/
 
+.part1 {
+  display: flex;
+  justify-content: space-between;
+}
 .part1,
 .part2 {
   max-width: 1200px;
   margin: auto;
 }
-.part1 {
-  display: flex;
-  justify-content: space-between;
+
+
+.notification {
+  background-color: lightgray;
+  text-decoration: none;
+  padding: 15px 26px;
+  position: relative;
+  display: inline-block;
+  border-radius: 2px;
 }
 
+.notification:hover {
+  background: red;
+}
+
+.notification .badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  padding: 5px 10px;
+  border-radius: 50%;
+  background: red;
+  color: white;
+}
 /* Galerie d'images */
 .slides {
   display: flex;
@@ -100,29 +104,42 @@ input[type="text"]:focus {
 }
 /*///////////////////////////////////*/
 
-/* Bouton retour en haut de page */
-#myBtn {
-  display: none; /* Hidden by default */
-  position: fixed; /* Fixed/sticky position */
-  bottom: 20px; /* Place the button at the bottom of the page */
-  right: 30px; /* Place the button 30px from the right */
-  z-index: 99; /* Make sure it does not overlap */
-  border: none; /* Remove borders */
-  outline: none; /* Remove outline */
-  background-color: red; /* Set a background color */
-  color: white; /* Text color */
-  cursor: pointer; /* Add a mouse pointer on hover */
-  padding: 15px; /* Some padding */
-  border-radius: 10px; /* Rounded corners */
-  font-size: 18px; /* Increase font size */
-  transition-delay: top 2.5s ease-in-out;
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1500px;
+  position: relative;
+  margin: auto;
 }
 
-#myBtn:hover {
-  background-color: #555; /* Add a dark-grey background on hover */
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
 }
-/*///////////////////////////////////*/
 
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a grey background color */
+.prev:hover,
+.next:hover {
+  background-color: #f1f1f1;
+  color: black;
+}
 /*Bouton aide et contact*/
 .button1 {
   background-color: #215dea;
@@ -145,39 +162,10 @@ footer {
   background-color: #ddd;
   margin-top: 20px;
 }
-/* Slideshow container */
-.slideshow-container {
-  max-width: 1500px;
-  position: relative;
+p{
+  text-align: left;
   margin: auto;
-}
-
-/* Next & previous buttons */
-.prev,
-.next {
-  cursor: pointer;
-  position: absolute;
-  top: 50%;
-  width: auto;
-  padding: 16px;
-  margin-top: -22px;
-  color: white;
+  padding-left: 100px;
+  font-size: 20px;
   font-weight: bold;
-  font-size: 18px;
-  transition: 0.6s ease;
-  border-radius: 0 3px 3px 0;
-  user-select: none;
-}
-
-/* Position the "next button" to the right */
-.next {
-  right: 0;
-  border-radius: 3px 0 0 3px;
-}
-
-/* On hover, add a grey background color */
-.prev:hover,
-.next:hover {
-  background-color: #f1f1f1;
-  color: black;
 }

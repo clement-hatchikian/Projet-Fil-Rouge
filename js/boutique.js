@@ -27,9 +27,12 @@ fetch('http://127.0.0.1:5500/products.json')
                 article.innerHTML=`
                 <img src="" >
                 <h2>${element.title}</h2>
-                <p> </p>
-                <p> </p>
-                <a> </a>
+                <img src="${element.imageurl}" alt="${element.title}">
+                <p>$${element.price}</p>
+                <p>${element.description}</p>
+                <a href="detail">Voir détails</a>
+                <p>Stock: ${element.stock}</p>
+                <p>Note: ${element.rating}</p>
                 `
                 gamesContainer.appendChild(article)
             });

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="Index.css" />
+    <link rel="stylesheet" href="css/main.css" />
     <link rel="icon" type="image/x-icon" href="/fil rouge.png" />
     <link
       rel="stylesheet"
@@ -18,15 +18,14 @@
 
   <body>
     <header>
-      <h1>Au Fil des Promesses</h1>
-
+      <p class="baseline">Au Fil des Promesses</p>
       <div class="part1">
         <div class="topnav">
           <img id="Menu" src="img/hamburger.png" width="50px" alt="Menu" />
-          <a class="active" href="#home">Menu</a>
-          <a href="#news">Catégorie</a>
-          <a href="#contact">S'identifier</a>
-          <a href="#about">Mon compte</a>
+          <a href="/">Menu</a>
+          <a href="product.html">Homme</a>
+          <a href="#">Femme</a>
+          <a class="contact" href="#">S'identifier</a>
         </div>
       </div>
       <div class="part2">
@@ -34,227 +33,231 @@
       </div>
     </header>
 
-    <p>Slideshow 1:</p>
-    <div class="slideshow-container">
-      <div class="slides mySlides1">
-        <div class="slide">
-          <img src="img/thsirtnoel.jpg" alt="" />
+    <main>
+      <p>Slideshow 1:</p>
+      <div class="slideshow-container">
+        <div class="slides mySlides1">
+          <div class="slide">
+            <img src="img/thsirtnoel.jpg" alt="" />
+          </div>
+          <div class="slide">
+            <img src="img/noel3.jpg" alt="" />
+          </div>
+          <div class="slide">
+            <img src="img/noel.jpg" alt="" />
+          </div>
+          <div class="slide">
+            <img src="img/catnoel.jpg" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="img/noel3.jpg" alt="" />
+
+        <div class="slides mySlides1">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="img/noel.jpg" alt="" />
+
+        <div class="slides mySlides1">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="img/catnoel.jpg" alt="" />
-        </div>
+
+        <a class="prev" onclick="plusSlides(-1, 0)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 0)">&#10095;</a>
       </div>
 
-      <div class="slides mySlides1">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
+      <p>Slideshow 2:</p>
+      <div class="slideshow-container">
+        <div class="slides mySlides2">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
+
+        <div class="slides mySlides2">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
+
+        <div class="slides mySlides2">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
+        <a class="prev" onclick="plusSlides(-1, 1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 1)">&#10095;</a>
       </div>
+      <h1>Article qui pourrait vous plaire</h1>
 
-      <div class="slides mySlides1">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
+      <p>Slideshow 3:</p>
+      <div class="slideshow-container">
+        <div class="slides mySlides3">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
+
+        <div class="slides mySlides3">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
+
+        <div class="slides mySlides3">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
+        <a class="prev" onclick="plusSlides(-1, 2)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 2)">&#10095;</a>
       </div>
+      <p>Slideshow 4:</p>
 
-      <a class="prev" onclick="plusSlides(-1, 0)">&#10094;</a>
-      <a class="next" onclick="plusSlides(1, 0)">&#10095;</a>
-    </div>
+      <div class="slideshow-container">
+        <div class="slides mySlides4">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=a" alt="" />
+          </div>
+        </div>
 
-    <p>Slideshow 2:</p>
-    <div class="slideshow-container">
-      <div class="slides mySlides2">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
+        <div class="slides mySlides4">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=b" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
+
+        <div class="slides mySlides4">
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
+
+          <div class="slide">
+            <img src="https://placehold.co/600x400?text=c" alt="" />
+          </div>
         </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
+        <a class="prev" onclick="plusSlides(-1, 3)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 3)">&#10095;</a>
       </div>
-
-      <div class="slides mySlides2">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-      </div>
-
-      <div class="slides mySlides2">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-      </div>
-      <a class="prev" onclick="plusSlides(-1, 1)">&#10094;</a>
-      <a class="next" onclick="plusSlides(1, 1)">&#10095;</a>
-    </div>
-    <h1>Article qui pourrait vous plaire</h1>
-
-    <p>Slideshow 3:</p>
-    <div class="slideshow-container">
-      <div class="slides mySlides3">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-      </div>
-
-      <div class="slides mySlides3">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-      </div>
-
-      <div class="slides mySlides3">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-      </div>
-      <a class="prev" onclick="plusSlides(-1, 2)">&#10094;</a>
-      <a class="next" onclick="plusSlides(1, 2)">&#10095;</a>
-    </div>
-    <p>Slideshow 4:</p>
-
-    <div class="slideshow-container">
-      <div class="slides mySlides4">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=a" alt="" />
-        </div>
-      </div>
-
-      <div class="slides mySlides4">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=b" alt="" />
-        </div>
-      </div>
-
-      <div class="slides mySlides4">
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-
-        <div class="slide">
-          <img src="https://placehold.co/600x400?text=c" alt="" />
-        </div>
-      </div>
-      <a class="prev" onclick="plusSlides(-1, 3)">&#10094;</a>
-      <a class="next" onclick="plusSlides(1, 3)">&#10095;</a>
-    </div>
+      
+    </main>
+    
     <button class="button1"><strong>Aide et contact</strong></button>
+    
     <footer>
       Mentions légales | Conditions générales de vente | Politique de
-      confidentialité | Cookies © 2025 Au Fil des Promesses
+      confidentialité | Cookies © 2026 Au Fil des Promesses
     </footer>
 
     <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
-
     <script>
       let slideIndex = [1, 1, 1, 1];
       let slideId = ["mySlides1", "mySlides2", "mySlides3", "mySlides4"];
@@ -291,8 +294,8 @@
 
       function scrollFunction() {
         if (
-          document.body.scrollTop > 20 ||
-          document.documentElement.scrollTop > 20
+          document.body.scrollTop > 500 ||
+          document.documentElement.scrollTop > 500
         ) {
           mybutton.style.display = "flex";
         } else {
