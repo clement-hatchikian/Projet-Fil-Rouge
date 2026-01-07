@@ -1,58 +1,6 @@
-
 .mySlides1,
 .mySlides2 {
   display: none;
-}
-img {
-  vertical-align: middle;
-}
-
-body {
-  margin: auto;
-  background-color: whitesmoke;
-}
-h1 {
-  text-align: center;
-}
-header {
-  margin: auto;
-}
-a {
-  font-size: 24px;
-}
-
-/* BARRE DE NAV */
-.topnav {
-  overflow: hidden;
-  background-color: white;
-}
-
-.topnav a {
-  margin: auto;
-  float: left;
-  color: #000000;
-  text-align: center;
-  padding: 14px 35px;
-  text-decoration: none;
-  font-size: 17px;
-}
-
-#Menu{
-  margin: auto;
-  padding: 4px;
-  float: left;
-  border: none;
-}
-
-
-.topnav a:hover {
-  background-color: lightgray;
-  color: black;
-}
-
-.topnav a.active {
-  background-color: #04aa6d;
-  color: black;
 }
 
 /* BARRE DE RECHERCHE */
@@ -135,12 +83,6 @@ input[type="text"]:focus {
   align-items: center;
 }
 
-footer {
-  text-align: center;
-  padding: 10px;
-  background-color: #ddd;
-  margin-top: 20px;
-}
 /* Slideshow container */
 .slideshow-container {
   max-width: 1500px;
@@ -176,4 +118,7 @@ footer {
 .next:hover {
   background-color: #f1f1f1;
   color: black;
+}
+footer {
+  background-color: gray;
 }

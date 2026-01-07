@@ -4,21 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/main.css" />
+        <link rel="icon" type="image/x-icon" href="img/logo1.png" />
+
     <title>Page Produits</title>
   </head>
   <body>
-
     <header>
-      <p class="baseline">Au Fil des Promesses</p>
+      <p class="baseline"><strong>Au Fil des Promesses</strong></p>
       <div class="part1">
         <div class="topnav">
-          <img id="Menu" src="img/hamburger.png" width="50px" alt="Menu" />
           <a href="/">Menu</a>
           <a href="product.html">Homme</a>
           <a href="#">Femme</a>
-          <a class="contact" href="#">S'identifier</a>
+          <a href="#">Enfant</a>
+
+          <a class="contact" href="myaccount.html">Mon Compte</a>
         </div>
       </div>
+      <input type="checkbox" id="menu-toggle" />
+
+      <!-- Label qui agit comme bouton pour la checkbox -->
+      <label for="menu-toggle" class="hamburger">
+        <img src="img/hamburger.png" alt="Menu" />
+      </label>
+      <nav class="menu">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">À propos</a></li>
+  </ul>
+</nav>
       <div class="part2">
         <input type="text" name="Recherche" placeholder="Rechercher..." />
       </div>
@@ -29,12 +45,14 @@
       <div class="habits-container"></div>
     </main>
 
+    <button class="button1"><strong>Aide et contact</strong></button>
+
     <footer>
       Mentions légales | Conditions générales de vente | Politique de
       confidentialité | Cookies © 2026 Au Fil des Promesses
     </footer>
+    <button onclick="topFunction()" id="myBtn1" title="Go to top">Top</button>
 
     <script src="js/boutique.js"></script>
-
   </body>
 </html>

@@ -1,0 +1,32 @@
+/* BARRE DE NAV */
+.topnav {
+  overflow: hidden;
+  background-color: white;
+}
+
+.topnav a {
+  margin: auto;
+  float: left;
+  color: #000000;
+  text-align: center;
+  padding: 14px 35px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: rgb(160, 227, 238);
+  color: black;
+}
+
+.topnav a.active {
+  background-color: #215bda;
+  color: black;
+}
+
+#Menu {
+  margin: auto;
+  padding: 4px;
+  float: left;
+  border: none;
+}

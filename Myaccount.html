@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/main.css" />
-    <link rel="icon" type="image/x-icon" href="/fil rouge.png" />
+    <link rel="icon" type="image/x-icon" href="/img/user_3917688.png" />
     <title>Mon compte</title>
   </head>
   <body>
@@ -13,17 +13,29 @@
       <p class="baseline">Au Fil des Promesses</p>
       <div class="part1">
         <div class="topnav">
-          <img id="Menu" src="img/hamburger.png" width="50px" alt="Menu" />
           <a href="/">Menu</a>
-          <a href="product.html">Homme</a>
-          <a href="#">Femme</a>
-          <a class="contact" href="#">S'identifier</a>
+          <a class="contact" href="myaccount.html">Mon Compte</a>
         </div>
       </div>
+      <input type="checkbox" id="menu-toggle" />
+
+      <!-- Label qui agit comme bouton pour la checkbox -->
+      <label for="menu-toggle" class="hamburger">
+        <img src="img/hamburger.png" alt="Menu" />
+      </label>
+      <nav class="menu">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">À propos</a></li>
+  </ul>
+</nav>
       <div class="part2">
         <input type="text" name="Recherche" placeholder="Rechercher..." />
       </div>
     </header>
+
 
     <main>
       <h1>Historique des commandes :</h1>

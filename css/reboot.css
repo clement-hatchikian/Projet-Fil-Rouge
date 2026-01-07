@@ -12,14 +12,81 @@ img {
   height: auto;
 }
 
-h1, h2, h3, h4, h5, h6, p {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
   margin: 0 0 16px 0;
 }
 
 main {
-    padding: 16px;
-    /* Center the main content */
-    max-width: 1200px;
-    margin: auto;
+  padding: 16px;
+  /* Center the main content */
+  max-width: 1200px;
+  margin: auto;
+  min-height: 75vh;
 }
 
+header {
+  margin: auto;
+  background-color: cadetblue;
+  padding: 16px 35px;
+  /* padding: 16px; */
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  background-color: rgb(31, 52, 53);
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Style du bouton hamburger */
+.hamburger img {
+  width: 40px;
+  cursor: pointer;
+  transition: transform 0.8s ease; /* Pour animer la rotation si besoin */
+}
+
+/* Menu caché par défaut (positionné au-dessus de l'écran) */
+.menu {
+  max-height: 0; /* Commence fermé */
+  overflow: hidden;
+  background: cadetblue;
+  transition: max-height cubic-bezier(0.19, 1, 0.22, 1) ease; /* Animation glisse */
+}
+
+/* Liste des liens */
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu ul li {
+  padding: 10px 20px;
+}
+
+.menu ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+/* Afficher le menu quand la checkbox est cochée */
+#menu-toggle:checked + .hamburger + .menu {
+  max-height: 500px; /* assez grand pour afficher tous les liens */
+}
+
+/* Animation optionnelle : rotation du hamburger */
+#menu-toggle:checked + .hamburger img {
+  transform: rotate(180deg);
+}
+/* Cacher la checkbox */
+#menu-toggle {
+  display: none;
+}
